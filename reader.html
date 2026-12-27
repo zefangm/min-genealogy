@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>读家谱 · 滕州闵氏家谱</title>
+<script>if(!location.hash)location.replace('/min-genealogy/read.html')</script>
+<link rel="icon" href="/min-genealogy/seal.svg"><meta name="description" content="1994年五修本电子版。在线阅读十册家谱，查找家族成员，追溯祖先世系。"><meta property="og:type" content="website"><meta property="og:title" content="读家谱 · 滕州闵氏家谱"><meta property="og:description" content="1994年五修本电子版。在线阅读十册家谱，查找家族成员，追溯祖先世系。"><meta property="og:site_name" content="滕州闵氏家谱"><link rel="stylesheet" href="/min-genealogy/share.css"><script defer src="/min-genealogy/share.js"></script>
+<link rel="stylesheet" href="/min-genealogy/reader.css">
+<script defer src="/min-genealogy/catalog.js"></script><script defer src="/min-genealogy/reader.js"></script>
+<script src="/min-genealogy/annotations.js"></script>
+<link rel="stylesheet" href="/min-genealogy/people-links.css"><script src="/min-genealogy/mentions.js"></script><script src="/min-genealogy/people-links.js"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="/min-genealogy/"><b>閔</b>滕州闵氏家谱</a>
+<nav><a id="returnBook" aria-label="返回目录" href="/min-genealogy/read.html"><span>← </span>返回目录</a><a href="/min-genealogy/find.html">查祖先</a><button data-share>分享</button></nav>
+<span class="edition">一九九四年 · 五修本</span>
+</header>
+<div class="mobile"><button id="toc" aria-controls="shelf" aria-expanded="false">☰ 选篇</button><span id="where"></span><button id="lookup">检索</button></div>
+<div id="shade" hidden></div>
+<aside id="shelf">
+<div class="bar"><a class="guideBack" href="/min-genealogy/read.html">← 十册目录</a><button id="hide">关闭</button><span>十册 · 1,642 张</span></div>
+<label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M15 15L21 21"/></svg><input type="search" id="q" placeholder="搜篇名、原文、译文、旁注或页码" aria-label="检索全书篇名、原文、译文或电子页码" autocomplete="off"></label>
+<div class="vols" id="vols" aria-label="选择册次"></div>
+<div id="summary"></div>
+<div id="list"></div>
+</aside>
+<main>
+<div class="eyebrow" id="crumb"></div>
+<h1 lang="zh-Hant" id="title"></h1>
+<div class="controls">
+<span id="type" hidden></span><div id="modes"><button data-mode="read">原文与译文</button><button data-mode="both">对照原书</button></div>
+<div id="fonts"><button id="sm" aria-label="缩小字号">小</button><span>字</span><button id="lg" aria-label="放大字号">大</button></div>
+<a id="tree" href="/min-genealogy/min-genealogy-audit.html">查世系</a>
+</div>
+<div class="view" id="view">
+<article id="parallel" aria-label="句读原文与白话译文"></article>
+<article id="words" lang="zh-Hant"></article>
+<section id="paper" aria-label="原书影印页">
+<div id="intro"></div><div id="strip"><label id="scrub"><span id="pos"></span><input type="range" step="1" id="progress" aria-label="本节阅读进度"></label><div id="flip"><button id="before" aria-label="前一张">上张</button><form id="pageForm"><label>第 <input type="number" id="num" min="1" aria-label="本册电子页码"> 张</label><span id="total"></span></form><button id="after" aria-label="后一张">下张</button><button id="large">放大</button></div>
+</div><div id="pages"></div></section>
+</div>
+<footer><a id="prev"></a><a id="next"></a></footer>
+<p class="note">电子页码按每册拍摄顺序编列，含封面、空白与重拍页。篇名依原书及整理目录暂拟。录文中的句读与简体白话译文由 AI 辅助整理，复校进度见各节标记。译文括号内的公历年份对应原谱纪年，农历月日未换算。标有“推定”的年份根据上下文推算。□ 表示字未定。“对照原书”按底稿分行，未录部分请查看原页。</p>
+</main>
+<dialog id="zoom"><div class="zbar"><button id="zprev">上张</button><button id="zminus" aria-label="缩小">−</button><span id="percent"></span><button id="zplus" aria-label="放大">＋</button><button id="znext">下张</button><button id="close">关闭</button></div><div id="pan"><div id="zoomFrame"><img id="big" alt=""></div></div></dialog>
+</body></html>

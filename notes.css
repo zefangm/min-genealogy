@@ -1,0 +1,5 @@
+.marginCard:empty{display:none}
+.marginCard{font-size:16px;line-height:1.75;margin:10px 0;background:#f1f4ec;border-left:3px solid #729987;padding:8px 13px;color:#27352d;overflow-wrap:anywhere}
+.marginCard strong{color:#235647;font-size:15px}
+.marginCard>div+div{padding-top:6px;border-top:1px solid #d4ddd6;margin-top:6px}
+.marginCard a{display:block;color:#145846;text-decoration:underline;text-underline-offset:4px;font-size:14px;line-height:2.3}

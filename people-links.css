@@ -1,0 +1,51 @@
+.storyIndex{font:15px/1.6 system-ui,sans-serif;color:#24594e;margin:0 0 18px;border-bottom:1px solid #e0e7e0;padding-bottom:10px}
+.storyIndex>summary,.storyProof summary,.storyList>summary{cursor:pointer;min-height:34px;line-height:34px;font-weight:600}
+.storyIndex small{font-size:14px;color:#586c63;margin-left:16px;font-weight:400}
+.storyIndex>div{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
+.storyIndex button.storyPerson{background:#eff4ef;padding:7px 12px;text-decoration:none;font-family:inherit}
+button.storyPerson{display:inline;appearance:none;font:inherit;letter-spacing:inherit;color:#146455;background:none;padding:0;margin:0;border:0;border-radius:2px;text-decoration:underline dashed #428273 1px;text-underline-offset:.23em;text-decoration-skip-ink:none;vertical-align:baseline;line-height:inherit;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
+.storyPerson:hover,.storyPerson:focus-visible{background:#e3f0e9;color:#144b41}
+.storyFlash{animation:storyLight 3.4s ease-out}
+@keyframes storyLight{0%,40%{background:#ffe6a7;box-shadow:0 0 0 3px #ffe6a7}100%{background:transparent}}
+@media(prefers-reduced-motion:reduce){.storyFlash{animation:none;outline:2px solid #ae7b38}}
+.storyLocked{overflow:hidden;scrollbar-gutter:stable}
+.storyCard,.storyReturn,.storyList{font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:0;text-align:left;color:#233b34}
+dialog.storyCard{position:fixed;inset:auto;margin:0;width:376px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 28px);border:1px solid #cddbd2;background:#fffefa;border-radius:14px;box-shadow:0 10px 40px #15332730;padding:0;overflow:auto;overscroll-behavior:contain}
+.storyCard::backdrop{background:rgba(18,41,34,.09)}
+.storyHead{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 12px 5px 21px;background:#fffefa;z-index:1}
+.storyHead h2{font:700 25px/1.4 var(--serif);color:#183e34;margin:0}
+.storyHead button,.storyReturn button{padding:0;min-width:40px;height:40px;font:24px/1 system-ui;border:none;background:none;color:#50645c;cursor:pointer}
+.storyText{padding:0 21px 18px;overflow-wrap:anywhere}
+.storyText p{margin:0 0 9px}
+.storyMeta,.storyProof,.storyDoubt{font-size:15px;color:#54645e}
+.storyRole{font-weight:600;color:#195d4e}
+.storyRole b{background:#f6e7d5;color:#82471d;padding:3px 6px;border-radius:4px;font-size:14px;margin-right:8px}
+.storyText dl{display:grid;grid-template-columns:auto 1fr;gap:5px 15px;margin:12px 0;border-top:1px solid #dde4db;padding-top:12px;font-size:15px}
+.storyText dt{color:#647168}
+.storyText dd{margin:0}
+.storyActions{display:flex;flex-wrap:wrap;gap:4px 13px;justify-content:space-between;align-items:center;margin-top:16px}
+.storyActions a,.storyList a{color:#1b6151;display:block;text-decoration:none;padding:9px 0;font-weight:500;font-size:15px}
+.storyActions a.storyGo{color:white;background:#195d4f;border-radius:7px;padding:10px;text-align:center;width:100%;font-size:16px;font-weight:600}
+.storyActions a.storyGo:hover{background:#114638}
+.storyProof,.storyList>div{border-top:1px solid #d8e0d9;padding-top:9px;margin-top:6px}
+.storyList>div>strong{display:block;color:#52685e;font-size:14px}
+.storyList a small{font-size:14px;color:#596d62;margin-left:6px;font-weight:400}
+.storyList a:hover{text-decoration:underline}
+.storyList>summary{color:#1b6151;font-size:15px}
+.storyList[open]{width:100%;max-height:45vh;overflow:auto}
+.storyReturn{position:fixed;z-index:9998;bottom:calc(15px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:calc(100vw - 28px);width:max-content;display:flex;align-items:center;background:#174e43;border:1px solid #e6efe8;border-radius:26px;box-shadow:0 3px 18px #132d2633}
+.storyReturn a,.storyReturn a:hover{display:block;padding:10px 4px 10px 18px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fffefa;text-decoration:none;background:transparent}
+.storyReturn button,.storyReturn button:hover:enabled{color:#fffefa;background:transparent;font-size:20px}
+body:has(.storyReturn){padding-bottom:80px}
+body:has(.storyReturn) .storyReturn button:focus-visible{outline:2px solid white}
+@media(max-width:740px){
+ dialog.storyCard{left:0!important;right:0!important;top:auto!important;bottom:0;width:100%;max-width:100%;max-height:72dvh;border-radius:17px 17px 0 0;border-bottom:none;padding-bottom:env(safe-area-inset-bottom)}
+ .storyCard::backdrop{background:#10281f45}
+ .storyHead{padding-top:16px}
+ .storyHead:before{content:"";position:absolute;top:7px;left:calc(50% - 17px);width:34px;height:4px;border-radius:3px;background:#c6d3cc}
+ .storyIndex small{margin-left:10px}
+ .storyIndex{font-size:14px}
+}
+#title .storyPerson:disabled{color:inherit;opacity:1;text-decoration:none;cursor:text}
+.storyCard .storyHead button:focus:not(:focus-visible){outline:none}
+@media(max-width:335px){.storyIndex small{display:block;margin-left:17px;line-height:1.55}}
